@@ -3,17 +3,15 @@
   <img src="./banner.svg" width="100%" alt="Brian Satihs Hernández González" />
 </div>
 
-<!-- ENCABEZADO SIN LÍNEA INFERIOR -->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Hola 👋, soy <a href="https://cvbrian.com" target="_blank">Brian Satihs Hernández González</a></h2></summary>
-  </ul>
+<!-- ENCABEZADO SIN LÍNEA INFERIOR NI VIÑETAS -->
+<div id="user-content-toc" align="center">
+  <summary><h2 style="display: inline-block">Hola 👋, soy <a href="https://cvbrian.com" target="_blank">Brian Satihs Hernández González</a></h2></summary>
 </div>
 
-<!-- TEXTO ANIMADO (TYPING SVG EN ROJO NEÓN) -->
+<!-- TEXTO ANIMADO (TYPING SVG EN ROJO NEÓN - ANCHO AMPLIADO PARA NO CORTAR PALABRAS) -->
 <div align="center">
   <a href="https://cvbrian.com" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF1E38&center=true&vCenter=true&width=750&lines=Especialidad+en+Administraci%C3%B3n+de+Bases+de+Datos+(SQL+Server);Proyecci%C3%B3n+Profesional%3A+Administraci%C3%B3n+de+BD+en+Entornos+SAP;Desarrollo+Web+Full-Stack+(Laravel%2C+React%2C+Astro%2C+Python);Tesis%3A+Gesti%C3%B3n+Aut%C3%B3noma+de+Respaldos+con+Agentes+SQL" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FF1E38&center=true&vCenter=true&width=880&lines=Especialidad+en+Administraci%C3%B3n+de+Bases+de+Datos+(SQL+Server);Proyecci%C3%B3n+Profesional%3A+Administraci%C3%B3n+de+BD+en+Entornos+SAP;Desarrollo+Web+Full-Stack+(Laravel%2C+React%2C+Astro%2C+Python);Tesis%3A+Gesti%C3%B3n+Aut%C3%B3noma+de+Respaldos+con+Agentes+SQL" alt="Typing SVG" />
   </a>
 </div>
 
@@ -32,7 +30,7 @@
 
 <hr />
 
-<!-- SECCIÓN SOBRE MÍ EN DOS COLUMNAS -->
+<!-- SECCIÓN SOBRE MÍ EN DOS COLUMNAS (SIN VIÑETAS) -->
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -40,21 +38,21 @@
       <p>
         Estudiante de <strong>Ingeniería en Sistemas Computacionales</strong> en la <strong>UAT</strong> con especialidad en <strong>Administración de Bases de Datos</strong> y formación previa como <em>Técnico en Informática</em>.
       </p>
-      <ul>
-        <li>🗄️ <strong>Tesis Actual:</strong> <em>Gestión Autónoma de respaldos mediante Agentes en SQL Server Developer</em>.</li>
-        <li>🎯 <strong>Meta Profesional:</strong> Especializarme a futuro en la <strong>administración de bases de datos empresariales en entornos SAP</strong> (SAP HANA / SAP Basis DBA).</li>
-        <li>💻 <strong>Experiencia Práctica:</strong> Soporte técnico de redes de voz y datos, Windows Server, documentación de procesos de negocio y desarrollo de sistemas con SQL Server, Laravel, Python, C#, React y Astro.</li>
-      </ul>
+      <p>
+        🗄️ <strong>Tesis Actual:</strong> <em>Gestión Autónoma de respaldos mediante Agentes en SQL Server Developer</em>.<br /><br />
+        🎯 <strong>Meta Profesional:</strong> Especializarme a futuro en la <strong>administración de bases de datos empresariales en entornos SAP</strong> (SAP HANA / SAP Basis DBA).<br /><br />
+        💻 <strong>Experiencia Práctica:</strong> Soporte técnico de redes de voz y datos, Windows Server, documentación de procesos de negocio y desarrollo de sistemas con SQL Server, Laravel, Python, C#, React y Astro.
+      </p>
     </td>
     <td width="42%" valign="top">
       <h3>⚡ Más allá del código</h3>
-      <ul>
-        <li>♟️ Estrategia y táctica en <strong>ajedrez</strong>.</li>
-        <li>🏀 Aficionado y jugador de <strong>básquetbol</strong>.</li>
-        <li>🎨 Dibujo y escritura creativa / poesía.</li>
-        <li>🎮 Videojuegos indie (<em>Hollow Knight</em>) y desarrollo en Unity.</li>
-        <li>🌐 Portafolio oficial: <a href="https://cvbrian.com" target="_blank"><strong>cvbrian.com</strong></a></li>
-      </ul>
+      <p>
+        ♟️ Estrategia y táctica en <strong>ajedrez</strong>.<br /><br />
+        🏀 Aficionado y jugador de <strong>básquetbol</strong>.<br /><br />
+        🎨 Dibujo y escritura creativa / poesía.<br /><br />
+        🎮 Videojuegos indie (<em>Hollow Knight</em>) y desarrollo en Unity.<br /><br />
+        🌐 Portafolio oficial: <a href="https://cvbrian.com" target="_blank"><strong>cvbrian.com</strong></a>
+      </p>
     </td>
   </tr>
 </table>
@@ -62,10 +60,8 @@
 <hr />
 
 <!-- STACK TECNOLÓGICO CON SKILLICONS + BADGES DE ESPECIALIDAD -->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Tecnologías, Herramientas y Enfoque 🛠️</h2></summary>
-  </ul>
+<div id="user-content-toc" align="center">
+  <summary><h2 style="display: inline-block">Tecnologías, Herramientas y Enfoque 🛠️</h2></summary>
 </div>
 
 <p align="center">
@@ -90,10 +86,8 @@
 <hr />
 
 <!-- PROYECTOS DESTACADOS -->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Proyectos & Arquitectura Destacada 🚀</h2></summary>
-  </ul>
+<div id="user-content-toc" align="center">
+  <summary><h2 style="display: inline-block">Proyectos & Arquitectura Destacada 🚀</h2></summary>
 </div>
 
 <table>
@@ -126,21 +120,19 @@
 <details>
   <summary><strong>➕ Ver más desarrollos (Unity 2D/3D, Realidad Aumentada, POS y Electrónica Digital)</strong></summary>
   <br />
-  <ul>
-    <li><strong>Satihs Service Manager:</strong> Esquema relacional en SQL Server para administración de talleres de soporte técnico y reparación de hardware.</li>
-    <li><strong>Sistema Punto de Venta (POS):</strong> Aplicación web con control de roles, inventario y corte de caja.</li>
-    <li><strong>Videojuegos & AR en Unity (C#):</strong> Prototipos 2D/3D (plataformas, físicas, supervivencia mecanográfica) y app móvil de Realidad Aumentada en Android.</li>
-    <li><strong>Contador Digital 00–99:</strong> Implementación física en protoboard con circuitos integrados LM555, CD4518, 74LS47 y displays de 7 segmentos.</li>
-  </ul>
+  <p>
+    🔹 <strong>Satihs Service Manager:</strong> Esquema relacional en SQL Server para administración de talleres de soporte técnico y reparación de hardware.<br /><br />
+    🔹 <strong>Sistema Punto de Venta (POS):</strong> Aplicación web con control de roles, inventario y corte de caja.<br /><br />
+    🔹 <strong>Videojuegos & AR en Unity (C#):</strong> Prototipos 2D/3D (plataformas, físicas, supervivencia mecanográfica) y app móvil de Realidad Aumentada en Android.<br /><br />
+    🔹 <strong>Contador Digital 00–99:</strong> Implementación física en protoboard con circuitos integrados LM555, CD4518, 74LS47 y displays de 7 segmentos.
+  </p>
 </details>
 
 <hr />
 
 <!-- ESTADÍSTICAS EN ROJO Y NEGRO -->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Actividad & Racha en GitHub 📊</h2></summary>
-  </ul>
+<div id="user-content-toc" align="center">
+  <summary><h2 style="display: inline-block">Actividad & Racha en GitHub 📊</h2></summary>
 </div>
 
 <div align="center">
@@ -150,10 +142,8 @@
 <br />
 
 <!-- CONECTA CONMIGO -->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Conecta Conmigo 🤝</h2></summary>
-  </ul>
+<div id="user-content-toc" align="center">
+  <summary><h2 style="display: inline-block">Conecta Conmigo 🤝</h2></summary>
 </div>
 
 <div align="center">
@@ -168,12 +158,10 @@
 <hr />
 
 <!-- DIAGRAMA RADIAL DE DOMINIO TÉCNICO -->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Dominio Técnico por Área 🕸️</h2></summary>
-  </ul>
+<div id="user-content-toc" align="center">
+  <summary><h2 style="display: inline-block">Dominio Técnico por Área 🕸️</h2></summary>
 </div>
 
 <div align="center">
-  <img src="./skills.svg" width="94%" alt="Gráfica Radial de Dominio Técnico" />
+  <img src="./skills.svg" width="100%" alt="Gráfica Radial de Dominio Técnico" />
 </div>

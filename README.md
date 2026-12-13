@@ -1,4 +1,4 @@
-<!-- BANNER SUPERIOR ONDULADO -->
+<!-- BANNER SUPERIOR LOCAL ANIMADO (ROJO Y NEGRO CON HEXÁGONOS) -->
 <div align="center">
   <img src="./banner.svg" width="100%" alt="Brian Satihs Hernández González" />
 </div>
@@ -10,10 +10,10 @@
   </ul>
 </div>
 
-<!-- TEXTO ANIMADO (TYPING SVG) -->
+<!-- TEXTO ANIMADO (TYPING SVG EN ROJO NEÓN) -->
 <div align="center">
   <a href="https://cvbrian.com" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00E5A8&center=true&vCenter=true&width=720&lines=Especialidad+en+Administraci%C3%B3n+de+Bases+de+Datos+(SQL+Server);Desarrollo+Web+Full-Stack+(Laravel%2C+React%2C+Astro%2C+Python);Infraestructura+TI%2C+Redes%2C+Virtualizaci%C3%B3n+%26+Windows+Server;Tesis%3A+Gesti%C3%B3n+Aut%C3%B3noma+de+Respaldos+con+Agentes+SQL" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF1E38&center=true&vCenter=true&width=750&lines=Especialidad+en+Administraci%C3%B3n+de+Bases+de+Datos+(SQL+Server);Proyecci%C3%B3n+Profesional%3A+Administraci%C3%B3n+de+BD+en+Entornos+SAP;Desarrollo+Web+Full-Stack+(Laravel%2C+React%2C+Astro%2C+Python);Tesis%3A+Gesti%C3%B3n+Aut%C3%B3noma+de+Respaldos+con+Agentes+SQL" alt="Typing SVG" />
   </a>
 </div>
 
@@ -21,12 +21,12 @@
 
 <!-- CONTADOR DE VISITAS Y ACCESOS DIRECTOS -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Satihsgg&label=Vistas%20del%20Perfil&color=00A86B&style=for-the-badge" alt="Visitas al perfil" />
+  <img src="https://komarev.com/ghpvc/?username=Satihsgg&label=Vistas%20del%20Perfil&color=FF1E38&style=for-the-badge" alt="Visitas al perfil" />
   <a href="https://cvbrian.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portafolio-cvbrian.com-00A86B?style=for-the-badge&logo=astro&logoColor=white" alt="Portafolio" />
+    <img src="https://img.shields.io/badge/Portafolio-cvbrian.com-FF1E38?style=for-the-badge&logo=astro&logoColor=white" alt="Portafolio" />
   </a>
   <a href="https://github.com/Satihsgg?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/Repositorios-Satihsgg-121212?style=for-the-badge&logo=github&logoColor=00E5A8" alt="Repositorios" />
+    <img src="https://img.shields.io/badge/Repositorios-Satihsgg-0D0D10?style=for-the-badge&logo=github&logoColor=FF1E38" alt="Repositorios" />
   </a>
 </div>
 
@@ -42,8 +42,8 @@
       </p>
       <ul>
         <li>🗄️ <strong>Tesis Actual:</strong> <em>Gestión Autónoma de respaldos mediante Agentes en SQL Server Developer</em>.</li>
-        <li>💻 <strong>Experiencia Práctica:</strong> Soporte técnico de redes de voz y datos, Windows Server, documentación de procesos de negocio y sistemas empresariales.</li>
-        <li>🚀 <strong>Desarrollo:</strong> Construcción de aplicaciones con SQL Server, Laravel, Python, C#, React y Astro.</li>
+        <li>🎯 <strong>Meta Profesional:</strong> Especializarme a futuro en la <strong>administración de bases de datos empresariales en entornos SAP</strong> (SAP HANA / SAP Basis DBA).</li>
+        <li>💻 <strong>Experiencia Práctica:</strong> Soporte técnico de redes de voz y datos, Windows Server, documentación de procesos de negocio y desarrollo de sistemas con SQL Server, Laravel, Python, C#, React y Astro.</li>
       </ul>
     </td>
     <td width="42%" valign="top">
@@ -64,7 +64,7 @@
 <!-- STACK TECNOLÓGICO CON SKILLICONS + BADGES DE ESPECIALIDAD -->
 <div id="user-content-toc">
   <ul align="center">
-    <summary><h2 style="display: inline-block">Tecnologías y Herramientas que Domino 🛠️</h2></summary>
+    <summary><h2 style="display: inline-block">Tecnologías, Herramientas y Enfoque 🛠️</h2></summary>
   </ul>
 </div>
 
@@ -74,10 +74,11 @@
   </a>
 </p>
 
-<!-- BADGES DE ESPECIALIDAD -->
+<!-- BADGES DE ESPECIALIDAD Y PROYECCIÓN SAP -->
 <div align="center">
   <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/SSMS-0078D4?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SSMS" />
+  <img src="https://img.shields.io/badge/Meta_Futura_%7C_SAP_DBA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP DBA Goal" />
   <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server" />
   <img src="https://img.shields.io/badge/Ubuntu_WSL-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu WSL" />
   <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware" />
@@ -135,7 +136,7 @@
 
 <hr />
 
-<!-- ESTADÍSTICAS ESTABLES -->
+<!-- ESTADÍSTICAS EN ROJO Y NEGRO -->
 <div id="user-content-toc">
   <ul align="center">
     <summary><h2 style="display: inline-block">Actividad & Racha en GitHub 📊</h2></summary>
@@ -143,7 +144,7 @@
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Satihsgg&background=0D1117&border=00A86B&stroke=00A86B&ring=00E5A8&fire=00E5A8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00E5A8&sideLabels=C9D1D9&dates=8B949E" alt="Streak Stats" />
+  <img src="https://streak-stats.demolab.com?user=Satihsgg&background=08080A&border=FF1E38&stroke=FF1E38&ring=FF1E38&fire=FF1E38&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF1E38&sideLabels=C9D1D9&dates=8B949E" alt="Streak Stats" />
 </div>
 
 <br />
@@ -157,16 +158,9 @@
 
 <div align="center">
   <a href="https://cvbrian.com" target="_blank">
-    <img src="https://img.shields.io/badge/Sitio_Web-cvbrian.com-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web" />
+    <img src="https://img.shields.io/badge/Sitio_Web-cvbrian.com-FF1E38?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web" />
   </a>
   <a href="https://github.com/Satihsgg" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Satihsgg-181717?style=for-the-badge&logo=github&logoColor=00E5A8" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Satihsgg-0D0D10?style=for-the-badge&logo=github&logoColor=FF1E38" alt="GitHub" />
   </a>
-</div>
-
-<br />
-
-<!-- BANNER INFERIOR -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:006B54,100:00E5A8&height=100&section=footer" width="100%" alt="Footer" />
 </div>

@@ -164,3 +164,16 @@
     <img src="https://img.shields.io/badge/GitHub-Satihsgg-0D0D10?style=for-the-badge&logo=github&logoColor=FF1E38" alt="GitHub" />
   </a>
 </div>
+
+<hr />
+
+<!-- DIAGRAMA RADIAL DE DOMINIO TÉCNICO -->
+<div id="user-content-toc">
+  <ul align="center">
+    <summary><h2 style="display: inline-block">Dominio Técnico por Área 🕸️</h2></summary>
+  </ul>
+</div>
+
+<div align="center">
+  <img src="./skills.svg" width="94%" alt="Gráfica Radial de Dominio Técnico" />
+</div>

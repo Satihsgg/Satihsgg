@@ -1,6 +1,6 @@
 <!-- BANNER SUPERIOR ONDULADO -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:006B54,100:00E5A8&height=205&section=header&text=Brian%20Satihs%20Hern%C3%A1ndez%20Gonz%C3%A1lez&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Ingenier%C3%ADa%20en%20Sistemas%20Computacionales%20%7C%20Bases%20de%20Datos%20%26%20Full-Stack&descAlignY=58&descSize=15" width="100%" alt="Banner" />
+  <img src="./banner.svg" width="100%" alt="Brian Satihs Hernández González" />
 </div>
 
 <!-- ENCABEZADO SIN LÍNEA INFERIOR -->
